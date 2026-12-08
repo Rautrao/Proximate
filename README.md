@@ -1,9 +1,7 @@
 # Proximate
 
-**A proximity-first emergency response system.** Mobile citizen app + real-time responder dashboard + marketing site, built end-to-end as the prototype for our DS2000 Systems Thinking for Design project.
+**A proximity-first emergency response system.** Mobile citizen app + real-time responder dashboard + marketing site, built end-to-end as the prototype 
 
-**Course:** DS2000 — Systems Thinking for Design · IIITDM Kancheepuram
-**Team (Group 13):** Ambadas Rautrao (CS24I1014) · Yashvanth S (CS24I1029) · P. Y. Nithillakrishi (CS24I1039) · Mukund Shah (CS24I1042)
 **Repo:** https://github.com/Rautrao/Proximate
 
 ---
