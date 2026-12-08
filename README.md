@@ -20,7 +20,7 @@ Conventional emergency response is centralised and slow. Proximate flips that: t
 
 The system implements every primary functional element identified in our **Assignment 1 ISM analysis**:
 
-| ISM Element (Assignment 1) | Level | Built? | Where |
+| ISM Element | Level | Built? | Where |
 |---|---|---|---|
 | Incident Detected (Trigger Alert) | 1 (Base) | ✅ | Long-press, shake, triple-press volume — [`hooks/useSOSEngine.ts`](hooks/useSOSEngine.ts), [`hooks/useShakeTrigger.ts`](hooks/useShakeTrigger.ts), [`hooks/useVolumeButtonTrigger.ts`](hooks/useVolumeButtonTrigger.ts) |
 | Notify Nearby Users (Community Network) | 2 (Mid) | ✅ | Socket.IO `incident:update` broadcast to `responders` room — [`server/server-mock.js`](server/server-mock.js) |
@@ -303,4 +303,3 @@ In priority order for our final submission:
 - **CARTO** for the dark-mode tile style
 - **OSRM** public demo server for road-network routing
 - **Overpass API** for OSM querying
-- Course faculty for DS2000 (Systems Thinking for Design), IIITDM
